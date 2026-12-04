@@ -16,9 +16,8 @@ import path from "path"
 // of apps/vite/package.json). Workspace sub-deps (clsx, radix-*, vaul, cmdk,
 // react-hook-form, etc.) are reached via the @vibe/ui entries crawl above.
 export default defineConfig({
-  // Absolute so the router basename and asset URLs resolve on deep links.
-  // Publish and HTML export pass their own base.
-  base: "/",
+  // Ruta base para GitHub Pages (debe coincidir con el nombre del repositorio).
+  base: "/Juego-Glint/",
   plugins: [react(), tailwindcss(), mercuryViewportPlugin()],
   resolve: {
     alias: {
@@ -48,6 +47,10 @@ export default defineConfig({
     allowedHosts: true,
     port: 5173,
     hmr: {
+      overlay: false,
+    },
+  },
+})
       overlay: false,
     },
   },
